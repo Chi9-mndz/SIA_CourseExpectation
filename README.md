@@ -1,1 +1,6 @@
 # SIA_CourseExpectation
+As a student taking Business Analytics, I expect that the subject System Integration and Architecture will give me a deeper understanding of how different systems and technologies work together. The subject sounds “bigatin,” but I’m expecting that the topics will be presented in a way that we can understand and gradually adapt to.
+
+I also expect that this subject will not be easy, since there might be times when it feels stressful and full of tasks. However, I believe that these challenges will help me grow as a student. I expect myself to endure and give my best no matter what. Through this subject, I believe I will become stronger, more disciplined, and gain many learnings not only from the lessons inside the classroom but also skills that I can apply in the outside world.
+
+In conclusion, I look forward to this subject because I know it will play an important role in my development as a Business Analytics student. Even if it may be challenging, I am motivated to learn and embrace every lesson it offers. I believe that System Integration and Architecture will prepare me for future opportunities and help me become more capable in both academics and real-life situations.
